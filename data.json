@@ -1,0 +1,26 @@
+{
+  "name": "Ida",
+  "age": 20,
+  "address": {
+    "street": "123 Main St",
+    "city": "Stockholm",
+    "state": "Sweden",
+    "postal_code": "12345"
+  },
+  "contacts": [
+    {
+      "type": "Email",
+      "value": "ida@hotmail.com"
+    },
+    {
+      "type": "Phone",
+      "value": "044500500"
+    }
+  ],
+  "appearance": {
+    "height_cm": 170,
+    "weight_kg": 60,
+    "eye_color": "Green",
+    "hair":"Curly and Red"
+  }
+}  
